@@ -44,3 +44,10 @@
 ## 许可
 
 本项目原创代码按 [MIT License](LICENSE) 许可。游戏相关素材不在该许可范围内，详见 [NOTICE.md](NOTICE.md)。
+## 鸣谢
+
+- [MaaEnd](https://github.com/MaaEnd/MaaEnd)
+- [MaaFramework](https://github.com/MaaXYZ/MaaFramework)
+
+本项目的 Windows 输入控制方案参考了上述项目的实现思路，
+图像识别及礼盒分拣逻辑独立开发。
